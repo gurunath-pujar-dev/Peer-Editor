@@ -2,8 +2,8 @@
 
 A web application that provide realtime collaborative code-editor for users.
 
-
 ---
+<img width="1920" height="1080" alt="Screenshot (518)" src="https://github.com/user-attachments/assets/cbbcd5c5-6163-4693-bada-574188778155" />
 
 ## ✨ Features
 
@@ -87,14 +87,7 @@ Usage: Frontend: http://localhost:5173 & Backend: http://localhost:3000
 
 ---
 
-
-
-
-
-
-
-
-
+NOTE: USE MULTIPLE TABS OR USER AGENTS(BROWSER) TO TEST WEB-APP
 
 
 
